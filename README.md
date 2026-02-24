@@ -53,7 +53,7 @@ YourOS/
 ### 第一步：Fork 或 Clone 本仓库
 
 ```bash
-git clone https://github.com/<your-username>/YourOS.git
+git clone https://github.com/ZHYsfl/YourOS.git
 cd YourOS
 ```
 
@@ -64,11 +64,18 @@ cd YourOS
 | 文件/目录 | 填写内容 |
 |---|---|
 | `memory/profile/profile.md` | 个人画像：基本面、人格、技能、目标 |
-| `memory/tech_stack/tech_stack.md` | 你的技术栈偏好 |
+| `memory/tech_stack/tech_stack.md` | 你的技术栈偏好（vibe coding 时 AI 会参考） |
 | `memory/todo/goal.md` | 短期、中期、长期目标 |
 | `memory/record.txt` | 每天写一条日志 |
-| `memory/articles/` | 把你写的文章放进来 |
-| `memory/projects_or_researches/` | 放你做的项目 |
+| `memory/articles/` | 个人撰写的文章（独立 Git 仓库，首次需连接 GitHub） |
+| `memory/projects_or_researches/` | 个人项目或研究（每个项目独立 Git 仓库，首次需连接 GitHub） |
+| `memory/projects_or_researches/description.md` | 记录你有哪些项目、Git 工作流等 |
+| `memory/papers/` | 已发表的论文（有则放入） |
+| `memory/mbti/from_articles_and_record.md` | MBTI 自我探索记录（文章 ≥10 篇 + 日志 ≥15 天后解锁） |
+| `tolearn/papers/have_not_learned/` | 待学论文 |
+| `tolearn/papers/have_learned/` | 已学完的论文 |
+| `tolearn/projects/have_not_learned/` | 待学项目（独立 Git 仓库，需连接 GitHub） |
+| `tolearn/projects/have_learned/` | 已学完的项目（独立 Git 仓库，需连接 GitHub） |
 
 ### 第三步：每次和 AI 对话时
 
